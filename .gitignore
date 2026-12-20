@@ -1,0 +1,23 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# node
+node_modules/
+dist/
+
+# runtime and logs
+runtime/
+*.log
+
+# tooling
+.superpowers/
+playwright-report/
+test-results/
